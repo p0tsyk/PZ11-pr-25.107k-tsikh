@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Задачи</string>
+    <string name="screen_title">Мои задачи</string>
+    <string name="screen_subtitle">Список дел · tsikh · pr-25.107k</string>
+    <string name="task_input_label">Название задачи</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="empty_task_message">Введите название задачи</string>
+    <string name="length_message">Название задачи не может быть длиннее 60 символов</string>
+    <string name="calendar_error">Приложение календаря не найдено</string>
+    <string name="empty_list">Список задач пуст. Добавьте первую задачу</string>
+    <string name="total_tasks">Всего</string>
+    <string name="completed_tasks">Выполнено</string>
+    <string name="status_new">Новая</string>
+    <string name="status_done">Выполнено</string>
+    <string name="delete_task">Удалить задачу</string>
+    <string name="add_to_calendar">Добавить задачу в календарь</string>
+</resources>
